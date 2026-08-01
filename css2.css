@@ -1,0 +1,33 @@
+/* .box{
+    height: 60px;
+width: 70px;
+background-color: rgb(19, 99, 220);
+border: 20px 40px 20px;
+margin: 20px;
+padding: 1px;
+}
+.container{
+    height: 500px;
+    width: 800px;
+    border: 20px solid rgb(252, 26, 244);
+    display: flex;
+    /*justify-content: center;*/
+    /*align-items: center;*/
+    /* flex-direction: row;
+    flex-wrap: wrap;
+    padding: 10px;
+} */ 
+ .container{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-gap: 20px;
+}
+.item{
+
+ margin: 20px;
+ background-color: rgb(54, 229, 229);
+border: 5px solid rgb(182, 134, 230);
+
+
+
+}

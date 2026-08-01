@@ -1,0 +1,41 @@
+.container {
+    border: 4px solid rgb(192, 113, 76);
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+
+    position: relative;
+}
+.ani {
+  border: 5px solid olivedrab;
+  width: 20px;
+  height: 20px;
+  padding: 10px;
+  margin-bottom: 20px;
+  
+  background-color: 4px solid red;
+}
+.static-box {
+position: static;
+top: 200px;
+}
+.relative-box {
+    position: relative;
+    /*top: 50px;*/
+   /* left: 50px;*/
+}
+.absolute-box {
+    position: absolute;
+    right: 50px;
+
+}
+
+.box{
+    width: 140px;
+    height: 140px;
+    background-color: grey
+}
+
+.relative-box{
+    margin-top: 25px;
+}

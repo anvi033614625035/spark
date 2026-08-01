@@ -1,0 +1,13 @@
+.container{
+    display:flex;
+}
+.box{
+    border: 2px solid black;
+    width: 400px;
+    padding: 20px ;
+margin: 10px solid black;
+align-items: center;
+text-align: center;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 20px;
+}
